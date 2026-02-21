@@ -1,0 +1,66 @@
+*{
+    margin: 0;
+    padding: 0;
+    background-color: beige;
+}
+
+.container{
+    
+    width: 99.9%;
+   height: 76.5vh;
+    border: 1px solid lightblue;
+    text-align: center;
+    padding-top: 170px;
+    overflow: hidden;
+    
+    
+
+   
+}
+.fruits{
+    margin: auto;
+    width: 500px;
+    border: 2px solid lightcoral;
+    margin-top: 20px;
+    padding-top: 20px;
+
+}
+.laptops{
+    margin: auto;
+     border: 2px solid lightcoral;
+     margin-top: 30px;
+     width: 500px;
+     height: 50px;
+     padding-top: 20px;
+     
+    
+}
+ul{
+    padding-top: 30px;
+    padding-bottom: 30px;
+
+}
+li:hover{
+    padding: 10px;
+    border: 2px solid lightgreen;
+    border-radius: 5px;
+    background-color: lightseagreen;
+    color: aliceblue;
+    transition: .1s ease-in-out;
+    font-weight: bold;
+
+
+}
+
+.lappy{
+    display: flex;
+    justify-content: center;
+    list-style-type: none;
+    gap: 20px;
+}
+.fruities{
+    display: flex;
+    justify-content: center;
+    list-style-type: none;
+    gap: 20px;
+}
