@@ -17,7 +17,7 @@ function laptops(){
     
    });
    console.log(laptops);
-       
+       fruits();
         
     }
 
@@ -33,6 +33,6 @@ fruit.forEach(el=>{
     });
     console.log(fruiti);
 }
-fruits();
+
 
 
