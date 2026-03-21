@@ -1,4 +1,9 @@
 //1
+document.addEventListener(DOMContentLoaded, function(){
+
+
+
+
 let laptop = ['Dell', 'Lenovo', 'HP', 'Asus', 'Samsung', 'Toshiba'];
 
 let fruit =['Apple', 'Orange', 'Peach', 'Pineapple', 'Lemon', 'Grapes'];
@@ -25,3 +30,5 @@ function fruit(){
     }
 }
 fruit()
+
+});
