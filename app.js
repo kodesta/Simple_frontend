@@ -1,7 +1,7 @@
 //1
 let laptop = ['Dell', 'Lenovo', 'HP', 'Asus', 'Samsung', 'Toshiba'];
 
-let frui =['Apple', 'Orange', 'Peach', 'Pineapple', 'Lemon', 'Grapes'];
+let fruit =['Apple', 'Orange', 'Peach', 'Pineapple', 'Lemon', 'Grapes'];
 
 function laptops(){
     for (let i = 0; i < laptop.length; i++) {
@@ -16,7 +16,7 @@ laptops()
 function fruit(){
     for(let i=0;i<frui.length;i++){
     let fr = document.createElement('li');
-    fr.textContent = frui[i];
+    fr.textContent = fruit[i];
     document.getElementById('fruits').appendChild(fr);
     }
 }
