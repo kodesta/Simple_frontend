@@ -4,13 +4,17 @@ let laptop = ['Dell', 'Lenovo', 'HP', 'Asus', 'Samsung', 'Toshiba'];
 let fruit =['Apple', 'Orange', 'Peach', 'Pineapple', 'Lemon', 'Grapes'];
 
 function laptops(){
-    for (let i = 0; i < laptop.length; i++) {
-        let li = document.createElement('li');
-        li.textContent = laptop[i];
-        document.getElementById('laps').appendChild(li);
+    const laptops = document.getElementById('laps');
+   laptop.forEach(element => {
+     let li = document.createElement('li');
+        li.textContent = element;
+       laptops.appendChild(li);
+    
+   });
+       
         
     }
-}
+
 laptops()
 
 function fruit(){
