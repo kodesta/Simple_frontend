@@ -1,5 +1,5 @@
 //1
-document.addEventListener(DOMContentLoaded, function(){
+
 
 
 
@@ -16,19 +16,23 @@ function laptops(){
        laptops.appendChild(li);
     
    });
+   console.log(laptops);
        
         
     }
 
 laptops()
 
-function fruit(){
-    for(let i=0;i<frui.length;i++){
-    let fr = document.createElement('li');
-    fr.textContent = fruit[i];
-    document.getElementById('fruits').appendChild(fr);
-    }
+// fruit
+function fruits(){
+    const fruiti =document.getElementById('fruits');
+fruit.forEach(el=>{
+    let lis = document.createElement('li');
+    lis.textContent = el;
+    fruiti.appendChild(lis);
+    });
+    console.log(fruiti);
 }
-fruit()
+fruits();
 
-});
+
